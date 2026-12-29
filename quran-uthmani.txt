@@ -1,0 +1,899 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: https://tanzil.net/
+Subject: Maryam [19:1] - Tanzil Quran Navigator
+Date: Tue, 29 Dec 2026 08:16:17 GMT
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--MmrF2kPcdZeStOV73XeknquzSXF3QNZUZczNGvtqRw----"
+
+
+------MultipartBoundary--MmrF2kPcdZeStOV73XeknquzSXF3QNZUZczNGvtqRw----
+Content-Type: text/html
+Content-ID: <frame-ED6A4966764E8679BA2AC114A8ADC153@mhtml.blink>
+Content-Transfer-Encoding: binary
+Content-Location: https://tanzil.net/
+
+<!DOCTYPE html><html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><link rel="stylesheet" type="text/css" href="cid:css-a7719c85-8a43-4b1a-afd7-19c4857c1976@mhtml.blink" />
+
+<title>Maryam [19:1] - Tanzil Quran Navigator</title>
+<meta name="robots" content="index, follow">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<meta name="description" content="Browse, Search, and Listen to the Holy Quran. With accurate Quran text and Quran translations in various languages.">
+<meta name="keywords" content="Quran Translation Authentic Accurate Qur'an Text Kuran Roots Koran Recitation Tartil Tarteel Learn Quraan Online Application Download
+تنزيل القرآن الكريم قرائت قرآن ترتيل Keywords">
+<meta name="google-site-verification" content="CJe3dBnJEyw0mAYhAKykXbqlE0FT5y6DYi_nvSzgpMo">
+<meta name="google-site-verification" content="UBkTIlG-WYvxA24clT7L8blWV9IHB2tSneIYPqTJL4c">
+<link rel="shortcut icon" href="https://tanzil.net/img/icons/tanzil.svg">
+<link rel="apple-touch-icon" sizes="180x180" href="https://tanzil.net/img/icons/apple-touch-icon.png">
+<link rel="manifest" href="https://tanzil.net/img/icons/site.webmanifest">
+<meta name="application-name" content="Tanzil">
+<meta name="apple-mobile-web-app-title" content="Tanzil">
+<link href="https://tanzil.net/dist/main.css?v24449" rel="stylesheet">
+
+</head>
+<body style="direction: ltr;">
+<div id="container"><div class="mobile">
+<div class="main-tabs">
+<div class="quran-tab trans-tab" style="font-size: 19px;">
+<div class="page-header dir rtl" style="font-family: hafs, Times New Roman;">
+<div class="suraName">سورة مريم</div>
+<div class="pageNumber">٣٠٥</div>
+<div class="juzName">الجزء ١٦</div>
+</div>
+<div class="arrow">
+<span class="left icon-chevron-left"></span>
+<span class="right icon-chevron-right"></span>
+</div>
+<div class="swipe" style="visibility: visible; height: 634px;">
+<div class="swipe-wrap" style="width: 2310px;">
+<div data-index="0" style="width: 385px; left: 0px; transition-duration: 0ms; transform: translateX(0px);">
+<div class="page" id="page-0" data="simple.305" style="font-size: 19px; height: 634px; min-height: 634px; width: 385px;"><div class="quranText" style="min-height: 634px; width: 361px; opacity: inherit; font-family: hafs; font-size: 1.15em; text-align: justify; direction: rtl;"><div class="suraHeaderFrame rtl">سورة مريم</div><div class="ayaText bism">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ </div>
+<span id="19-1" class="aya selected">كهيعص <span class="ayaNumber" style="font-size: 0.91em;">‎﴿١﴾‏</span></span>
+<span id="19-2" class="aya">ذِكْرُ رَحْمَتِ رَبِّكَ عَبْدَهُ زَكَرِيَّا <span class="ayaNumber" style="font-size: 0.91em;">‎﴿٢﴾‏</span></span>
+<span id="19-3" class="aya">إِذْ نَادَىٰ رَبَّهُ نِدَاءً خَفِيًّا <span class="ayaNumber" style="font-size: 0.91em;">‎﴿٣﴾‏</span></span>
+<span id="19-4" class="aya">قَالَ رَبِّ إِنِّي وَهَنَ الْعَظْمُ مِنِّي وَاشْتَعَلَ الرَّأْسُ شَيْبًا وَلَمْ أَكُن بِدُعَائِكَ رَبِّ شَقِيًّا <span class="ayaNumber" style="font-size: 0.91em;">‎﴿٤﴾‏</span></span>
+<span id="19-5" class="aya">وَإِنِّي خِفْتُ الْمَوَالِيَ مِن وَرَائِي وَكَانَتِ امْرَأَتِي عَاقِرًا فَهَبْ لِي مِن لَّدُنكَ وَلِيًّا <span class="ayaNumber" style="font-size: 0.91em;">‎﴿٥﴾‏</span></span>
+<span id="19-6" class="aya">يَرِثُنِي وَيَرِثُ مِنْ آلِ يَعْقُوبَ<span class="sign">&nbsp;ۖ</span> وَاجْعَلْهُ رَبِّ رَضِيًّا <span class="ayaNumber" style="font-size: 0.91em;">‎﴿٦﴾‏</span></span>
+<span id="19-7" class="aya">يَا زَكَرِيَّا إِنَّا نُبَشِّرُكَ بِغُلَامٍ اسْمُهُ يَحْيَىٰ لَمْ نَجْعَل لَّهُ مِن قَبْلُ سَمِيًّا <span class="ayaNumber" style="font-size: 0.91em;">‎﴿٧﴾‏</span></span>
+<span id="19-8" class="aya">قَالَ رَبِّ أَنَّىٰ يَكُونُ لِي غُلَامٌ وَكَانَتِ امْرَأَتِي عَاقِرًا وَقَدْ بَلَغْتُ مِنَ الْكِبَرِ عِتِيًّا <span class="ayaNumber" style="font-size: 0.91em;">‎﴿٨﴾‏</span></span>
+<span id="19-9" class="aya">قَالَ كَذَٰلِكَ قَالَ رَبُّكَ هُوَ عَلَيَّ هَيِّنٌ وَقَدْ خَلَقْتُكَ مِن قَبْلُ وَلَمْ تَكُ شَيْئًا <span class="ayaNumber" style="font-size: 0.91em;">‎﴿٩﴾‏</span></span>
+<span id="19-10" class="aya">قَالَ رَبِّ اجْعَل لِّي آيَةً<span class="sign">&nbsp;ۚ</span> قَالَ آيَتُكَ أَلَّا تُكَلِّمَ النَّاسَ ثَلَاثَ لَيَالٍ سَوِيًّا <span class="ayaNumber" style="font-size: 0.91em;">‎﴿١٠﴾‏</span></span>
+<span id="19-11" class="aya">فَخَرَجَ عَلَىٰ قَوْمِهِ مِنَ الْمِحْرَابِ فَأَوْحَىٰ إِلَيْهِمْ أَن سَبِّحُوا بُكْرَةً وَعَشِيًّا <span class="ayaNumber" style="font-size: 0.91em;">‎﴿١١﴾‏</span></span>
+</div></div>
+</div>
+<div data-index="1" style="width: 385px; left: -385px; transition-duration: 0ms; transform: translateX(385px);">
+<div class="page" id="page-1" data="simple.304" style="font-size: 19px; height: 634px; min-height: 634px; width: 385px;"><div class="quranText" style="min-height: 634px; width: 361px; opacity: inherit; font-family: hafs; font-size: 1.15em; text-align: justify; direction: rtl;"><span id="18-98" class="aya selected">قَالَ هَٰذَا رَحْمَةٌ مِّن رَّبِّي<span class="sign">&nbsp;ۖ</span> فَإِذَا جَاءَ وَعْدُ رَبِّي جَعَلَهُ دَكَّاءَ<span class="sign">&nbsp;ۖ</span> وَكَانَ وَعْدُ رَبِّي حَقًّا <span class="ayaNumber" style="font-size: 0.91em;">‎﴿٩٨﴾‏</span></span>
+<span id="18-99" class="aya"><span class="juz-sign">۞</span>  وَتَرَكْنَا بَعْضَهُمْ يَوْمَئِذٍ يَمُوجُ فِي بَعْضٍ<span class="sign">&nbsp;ۖ</span> وَنُفِخَ فِي الصُّورِ فَجَمَعْنَاهُمْ جَمْعًا <span class="ayaNumber" style="font-size: 0.91em;">‎﴿٩٩﴾‏</span></span>
+<span id="18-100" class="aya">وَعَرَضْنَا جَهَنَّمَ يَوْمَئِذٍ لِّلْكَافِرِينَ عَرْضًا <span class="ayaNumber" style="font-size: 0.91em;">‎﴿١٠٠﴾‏</span></span>
+<span id="18-101" class="aya">الَّذِينَ كَانَتْ أَعْيُنُهُمْ فِي غِطَاءٍ عَن ذِكْرِي وَكَانُوا لَا يَسْتَطِيعُونَ سَمْعًا <span class="ayaNumber" style="font-size: 0.91em;">‎﴿١٠١﴾‏</span></span>
+<span id="18-102" class="aya">أَفَحَسِبَ الَّذِينَ كَفَرُوا أَن يَتَّخِذُوا عِبَادِي مِن دُونِي أَوْلِيَاءَ<span class="sign">&nbsp;ۚ</span> إِنَّا أَعْتَدْنَا جَهَنَّمَ لِلْكَافِرِينَ نُزُلًا <span class="ayaNumber" style="font-size: 0.91em;">‎﴿١٠٢﴾‏</span></span>
+<span id="18-103" class="aya">قُلْ هَلْ نُنَبِّئُكُم بِالْأَخْسَرِينَ أَعْمَالًا <span class="ayaNumber" style="font-size: 0.91em;">‎﴿١٠٣﴾‏</span></span>
+<span id="18-104" class="aya">الَّذِينَ ضَلَّ سَعْيُهُمْ فِي الْحَيَاةِ الدُّنْيَا وَهُمْ يَحْسَبُونَ أَنَّهُمْ يُحْسِنُونَ صُنْعًا <span class="ayaNumber" style="font-size: 0.91em;">‎﴿١٠٤﴾‏</span></span>
+<span id="18-105" class="aya">أُولَٰئِكَ الَّذِينَ كَفَرُوا بِآيَاتِ رَبِّهِمْ وَلِقَائِهِ فَحَبِطَتْ أَعْمَالُهُمْ فَلَا نُقِيمُ لَهُمْ يَوْمَ الْقِيَامَةِ وَزْنًا <span class="ayaNumber" style="font-size: 0.91em;">‎﴿١٠٥﴾‏</span></span>
+<span id="18-106" class="aya">ذَٰلِكَ جَزَاؤُهُمْ جَهَنَّمُ بِمَا كَفَرُوا وَاتَّخَذُوا آيَاتِي وَرُسُلِي هُزُوًا <span class="ayaNumber" style="font-size: 0.91em;">‎﴿١٠٦﴾‏</span></span>
+<span id="18-107" class="aya">إِنَّ الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ كَانَتْ لَهُمْ جَنَّاتُ الْفِرْدَوْسِ نُزُلًا <span class="ayaNumber" style="font-size: 0.91em;">‎﴿١٠٧﴾‏</span></span>
+<span id="18-108" class="aya">خَالِدِينَ فِيهَا لَا يَبْغُونَ عَنْهَا حِوَلًا <span class="ayaNumber" style="font-size: 0.91em;">‎﴿١٠٨﴾‏</span></span>
+<span id="18-109" class="aya">قُل لَّوْ كَانَ الْبَحْرُ مِدَادًا لِّكَلِمَاتِ رَبِّي لَنَفِدَ الْبَحْرُ قَبْلَ أَن تَنفَدَ كَلِمَاتُ رَبِّي وَلَوْ جِئْنَا بِمِثْلِهِ مَدَدًا <span class="ayaNumber" style="font-size: 0.91em;">‎﴿١٠٩﴾‏</span></span>
+<span id="18-110" class="aya">قُلْ إِنَّمَا أَنَا بَشَرٌ مِّثْلُكُمْ يُوحَىٰ إِلَيَّ أَنَّمَا إِلَٰهُكُمْ إِلَٰهٌ وَاحِدٌ<span class="sign">&nbsp;ۖ</span> فَمَن كَانَ يَرْجُو لِقَاءَ رَبِّهِ فَلْيَعْمَلْ عَمَلًا صَالِحًا وَلَا يُشْرِكْ بِعِبَادَةِ رَبِّهِ أَحَدًا <span class="ayaNumber" style="font-size: 0.91em;">‎﴿١١٠﴾‏</span></span>
+</div></div>
+</div>
+<div data-index="2" style="width: 385px; left: -770px; transition-duration: 0ms; transform: translateX(-385px);">
+<div class="page" id="page-2" data="simple.306" style="font-size: 19px; height: 634px; min-height: 634px; width: 385px;"><div class="quranText" style="min-height: 634px; width: 361px; opacity: inherit; font-family: hafs; font-size: 1.15em; text-align: justify; direction: rtl;"><span id="19-12" class="aya selected">يَا يَحْيَىٰ خُذِ الْكِتَابَ بِقُوَّةٍ<span class="sign">&nbsp;ۖ</span> وَآتَيْنَاهُ الْحُكْمَ صَبِيًّا <span class="ayaNumber" style="font-size: 0.91em;">‎﴿١٢﴾‏</span></span>
+<span id="19-13" class="aya">وَحَنَانًا مِّن لَّدُنَّا وَزَكَاةً<span class="sign">&nbsp;ۖ</span> وَكَانَ تَقِيًّا <span class="ayaNumber" style="font-size: 0.91em;">‎﴿١٣﴾‏</span></span>
+<span id="19-14" class="aya">وَبَرًّا بِوَالِدَيْهِ وَلَمْ يَكُن جَبَّارًا عَصِيًّا <span class="ayaNumber" style="font-size: 0.91em;">‎﴿١٤﴾‏</span></span>
+<span id="19-15" class="aya">وَسَلَامٌ عَلَيْهِ يَوْمَ وُلِدَ وَيَوْمَ يَمُوتُ وَيَوْمَ يُبْعَثُ حَيًّا <span class="ayaNumber" style="font-size: 0.91em;">‎﴿١٥﴾‏</span></span>
+<span id="19-16" class="aya">وَاذْكُرْ فِي الْكِتَابِ مَرْيَمَ إِذِ انتَبَذَتْ مِنْ أَهْلِهَا مَكَانًا شَرْقِيًّا <span class="ayaNumber" style="font-size: 0.91em;">‎﴿١٦﴾‏</span></span>
+<span id="19-17" class="aya">فَاتَّخَذَتْ مِن دُونِهِمْ حِجَابًا فَأَرْسَلْنَا إِلَيْهَا رُوحَنَا فَتَمَثَّلَ لَهَا بَشَرًا سَوِيًّا <span class="ayaNumber" style="font-size: 0.91em;">‎﴿١٧﴾‏</span></span>
+<span id="19-18" class="aya">قَالَتْ إِنِّي أَعُوذُ بِالرَّحْمَٰنِ مِنكَ إِن كُنتَ تَقِيًّا <span class="ayaNumber" style="font-size: 0.91em;">‎﴿١٨﴾‏</span></span>
+<span id="19-19" class="aya">قَالَ إِنَّمَا أَنَا رَسُولُ رَبِّكِ لِأَهَبَ لَكِ غُلَامًا زَكِيًّا <span class="ayaNumber" style="font-size: 0.91em;">‎﴿١٩﴾‏</span></span>
+<span id="19-20" class="aya">قَالَتْ أَنَّىٰ يَكُونُ لِي غُلَامٌ وَلَمْ يَمْسَسْنِي بَشَرٌ وَلَمْ أَكُ بَغِيًّا <span class="ayaNumber" style="font-size: 0.91em;">‎﴿٢٠﴾‏</span></span>
+<span id="19-21" class="aya">قَالَ كَذَٰلِكِ قَالَ رَبُّكِ هُوَ عَلَيَّ هَيِّنٌ<span class="sign">&nbsp;ۖ</span> وَلِنَجْعَلَهُ آيَةً لِّلنَّاسِ وَرَحْمَةً مِّنَّا<span class="sign">&nbsp;ۚ</span> وَكَانَ أَمْرًا مَّقْضِيًّا <span class="ayaNumber" style="font-size: 0.91em;">‎﴿٢١﴾‏</span></span>
+<span id="19-22" class="aya"><span class="juz-sign">۞</span>  فَحَمَلَتْهُ فَانتَبَذَتْ بِهِ مَكَانًا قَصِيًّا <span class="ayaNumber" style="font-size: 0.91em;">‎﴿٢٢﴾‏</span></span>
+<span id="19-23" class="aya">فَأَجَاءَهَا الْمَخَاضُ إِلَىٰ جِذْعِ النَّخْلَةِ قَالَتْ يَا لَيْتَنِي مِتُّ قَبْلَ هَٰذَا وَكُنتُ نَسْيًا مَّنسِيًّا <span class="ayaNumber" style="font-size: 0.91em;">‎﴿٢٣﴾‏</span></span>
+<span id="19-24" class="aya">فَنَادَاهَا مِن تَحْتِهَا أَلَّا تَحْزَنِي قَدْ جَعَلَ رَبُّكِ تَحْتَكِ سَرِيًّا <span class="ayaNumber" style="font-size: 0.91em;">‎﴿٢٤﴾‏</span></span>
+<span id="19-25" class="aya">وَهُزِّي إِلَيْكِ بِجِذْعِ النَّخْلَةِ تُسَاقِطْ عَلَيْكِ رُطَبًا جَنِيًّا <span class="ayaNumber" style="font-size: 0.91em;">‎﴿٢٥﴾‏</span></span>
+</div></div>
+</div>
+</div>
+</div>
+<div class="browse settings dir rtl" style="height: 678px;">
+<div class="header"></div>
+<div class="body" style="height: 590px;">
+<div class="content">
+<div>Juz 1</div>
+</div>
+<div class="caption"></div>
+</div>
+</div>
+</div>
+<div class="search-tab search settings" style="height: 678px; display: none;">
+<div class="header">Search</div>
+<div class="search-box">
+<form>
+<div class="search-bar">
+<span class="icon-search"></span>
+<input class="searchText" type="text">
+</div>
+</form>
+</div>
+<div class="body" style="height: 564px;">
+<div class="caption result-info searchStat"></div>
+<div class="frame">
+<div class="results searchResults" style="font-size: 19px;"></div>
+</div>
+<div class="caption footer">Enter search word and press enter</div>
+</div>
+</div>
+<div class="settings-tab settings" style="height: 678px; display: none;">
+<div class="header">Settings</div>
+<div class="body" style="height: 634px;">
+<div class="title">Text</div>
+<div class="content">
+<div>
+<span class="label">Quran</span>
+<select id="typeMenu"><option value="simple">Simple</option><option value="simple-plain">Simple (Plain)</option><option value="simple-min">Simple (Minimal)</option><option value="simple-clean">Simple (Clean)</option><option value="uthmani">Uthmani</option><option value="uthmani-min">Uthmani (Minimal)</option></select>
+</div>
+<div>
+<span class="label">Translation</span>
+<select id="transMenu"><option value="sq.nahi">Albanian:  Efendi Nahi</option><option value="sq.mehdiu">Albanian:  Feti Mehdiu</option><option value="sq.ahmeti">Albanian:  Sherif Ahmeti</option><option value="ber.mensur">Amazigh:  At Mensur</option><option value="am.sadiq">Amharic:  ሳዲቅ &amp; ሳኒ ሐቢብ</option><option value="ar.jalalayn">Arabic:  تفسير الجلالين</option><option value="ar.muyassar">Arabic:  تفسير المیسر</option><option value="az.mammadaliyev">Azerbaijani:  Məmmədəliyev &amp; Bünyadov</option><option value="az.musayev">Azerbaijani:  Musayev 🔊</option><option value="bn.hoque">Bengali:  জহুরুল হক</option><option value="bn.bengali">Bengali:  মুহিউদ্দীন খান</option><option value="bs.korkut">Bosnian:  Korkut 🔊</option><option value="bs.mlivo">Bosnian:  Mlivo</option><option value="bg.theophanov">Bulgarian:  Теофанов</option><option value="zh.jian">Chinese:  Ma Jian</option><option value="zh.majian">Chinese:  Ma Jian - Traditional</option><option value="cs.hrbek">Czech:  Hrbek</option><option value="cs.nykl">Czech:  Nykl</option><option value="dv.divehi">Divehi:  ދިވެހި</option><option value="nl.keyzer">Dutch:  Keyzer</option><option value="nl.leemhuis">Dutch:  Leemhuis</option><option value="nl.siregar">Dutch:  Siregar</option><option value="en.ahmedali">English:  Ahmed Ali</option><option value="en.ahmedraza">English:  Ahmed Raza Khan</option><option value="en.arberry">English:  Arberry</option><option value="en.asad">English:  Asad</option><option value="en.daryabadi">English:  Daryabadi</option><option value="en.hilali">English:  Hilali &amp; Khan</option><option value="en.itani">English:  Itani 🔊</option><option value="en.maududi">English:  Maududi</option><option value="en.mubarakpuri">English:  Mubarakpuri</option><option value="en.pickthall">English:  Pickthall</option><option value="en.qarai">English:  Qarai</option><option value="en.qaribullah">English:  Qaribullah &amp; Darwish</option><option value="en.sahih">English:  Sahih International 🔊</option><option value="en.sarwar">English:  Sarwar</option><option value="en.shakir">English:  Shakir</option><option value="en.transliteration">English:  Transliteration</option><option value="en.wahiduddin">English:  Wahiduddin Khan</option><option value="en.yusufali">English:  Yusuf Ali</option><option value="fr.hamidullah">French:  Hamidullah</option><option value="de.aburida">German:  Abu Rida</option><option value="de.bubenheim">German:  Bubenheim &amp; Elyas</option><option value="de.khoury">German:  Khoury</option><option value="de.zaidan">German:  Zaidan</option><option value="ha.gumi">Hausa:  Gumi</option><option value="hi.farooq">Hindi:  फ़ारूक़ ख़ान &amp; अहमद</option><option value="hi.hindi">Hindi:  फ़ारूक़ ख़ान &amp; नदवी</option><option value="id.indonesian">Indonesian:  Bahasa Indonesia</option><option value="id.muntakhab">Indonesian:  Quraish Shihab</option><option value="id.jalalayn">Indonesian:  Tafsir Jalalayn</option><option value="it.piccardo">Italian:  Piccardo</option><option value="ja.japanese">Japanese:  Japanese</option><option value="ko.korean">Korean:  Korean</option><option value="ku.asan">Kurdish:  ته‌فسیری ئاسان</option><option value="ms.basmeih">Malay:  Basmeih</option><option value="ml.abdulhameed">Malayalam:  അബ്ദുല്‍ ഹമീദ് &amp; പറപ്പൂര്‍</option><option value="ml.karakunnu">Malayalam:  കാരകുന്ന് &amp; എളയാവൂര്</option><option value="no.berg">Norwegian:  Einar Berg</option><option value="ps.abdulwali">Pashto:  عبدالولي</option><option value="fa.ayati">Persian:  آیتی</option><option value="fa.ghomshei">Persian:  الهی قمشه‌ای</option><option value="fa.ansarian">Persian:  انصاریان</option><option value="fa.bahrampour">Persian:  بهرام پور</option><option value="fa.khorramdel">Persian:  خرمدل</option><option value="fa.khorramshahi">Persian:  خرمشاهی</option><option value="fa.sadeqi">Persian:  صادقی تهرانی</option><option value="fa.safavi">Persian:  صفوی</option><option value="fa.fooladvand">Persian:  فولادوند 🔊</option><option value="fa.gharaati">Persian:  قرائتی</option><option value="fa.mojtabavi">Persian:  مجتبوی</option><option value="fa.moezzi">Persian:  معزی</option><option value="fa.makarem">Persian:  مکارم شیرازی 🔊</option><option value="pl.bielawskiego">Polish:  Bielawskiego</option><option value="pt.elhayek">Portuguese:  El-Hayek</option><option value="ro.grigore">Romanian:  Grigore</option><option value="ru.abuadel">Russian:  Абу Адель</option><option value="ru.muntahab">Russian:  Аль-Мунтахаб</option><option value="ru.kalam">Russian:  Калям Шариф</option><option value="ru.krachkovsky">Russian:  Крачковский</option><option value="ru.kuliev">Russian:  Кулиев</option><option value="ru.osmanov">Russian:  Османов</option><option value="ru.porokhova">Russian:  Порохова</option><option value="ru.sablukov">Russian:  Саблуков</option><option value="sd.amroti">Sindhi:  امروٽي</option><option value="so.abduh">Somali:  Abduh</option><option value="es.asad">Spanish:  Asad</option><option value="es.bornez">Spanish:  Bornez</option><option value="es.cortes">Spanish:  Cortes</option><option value="es.garcia">Spanish:  Garcia</option><option value="sw.barwani">Swahili:  Al-Barwani</option><option value="sv.bernstrom">Swedish:  Bernström</option><option value="tg.ayati">Tajik:  Оятӣ</option><option value="ta.tamil">Tamil:  தமிழ்</option><option value="tt.nugman">Tatar:  Yakub Ibn Nugman</option><option value="th.thai">Thai:  ภาษาไทย</option><option value="tr.golpinarli">Turkish:  Abdulbakî Gölpınarlı</option><option value="tr.bulac">Turkish:  Alİ Bulaç</option><option value="tr.transliteration">Turkish:  Çeviriyazı</option><option value="tr.diyanet">Turkish:  Diyanet İşleri</option><option value="tr.vakfi">Turkish:  Diyanet Vakfı</option><option value="tr.yuksel">Turkish:  Edip Yüksel</option><option value="tr.yazir">Turkish:  Elmalılı Hamdi Yazır</option><option value="tr.ozturk">Turkish:  Öztürk</option><option value="tr.yildirim">Turkish:  Suat Yıldırım</option><option value="tr.ates">Turkish:  Süleyman Ateş</option><option value="ur.maududi">Urdu:  ابوالاعلی مودودی</option><option value="ur.kanzuliman">Urdu:  احمد رضا خان</option><option value="ur.ahmedali">Urdu:  احمد علی</option><option value="ur.jalandhry">Urdu:  جالندہری 🔊</option><option value="ur.qadri">Urdu:  طاہر القادری</option><option value="ur.jawadi">Urdu:  علامہ جوادی</option><option value="ur.junagarhi">Urdu:  محمد جوناگڑھی</option><option value="ur.najafi">Urdu:  محمد حسین نجفی</option><option value="ug.saleh">Uyghur:  محمد صالح</option><option value="uz.sodik">Uzbek:  Мухаммад Содик</option></select>
+</div>
+</div>
+<div class="title">Audio</div>
+<div class="content reciter">
+<div>
+<span class="label">Recitation</span>
+<select id="reciteMenu" class="reciteMenu"><option value="none">Off</option><option value="abdulbasit">AbdulBasit</option><option value="abdulbasit-mjwd">AbdulBasit (Mujawwad)</option><option value="afasy">Al-Afasy</option><option value="ajamy">Al-Ajamy</option><option value="akhdar">Al-Akhdar</option><option value="ghamadi">Al-Ghamadi</option><option value="hudhaify">Al-Hudhaify</option><option value="husary">Al-Husary</option><option value="husary-mjwd">Al-Husary (Mujawwad)</option><option value="juhany">Al-Juhany</option><option value="matrood">Al-Matrood</option><option value="minshawi">Al-Minshawi</option><option value="minshawi-mjwd">Al-Minshawi (Mujawwad)</option><option value="muaiqly">Al-Muaiqly</option><option value="qasim">Al-Qasim</option><option value="hani">Ar-Rafai</option><option value="sudais">As-Sudais</option><option value="shateri">Ash-Shateri</option><option value="shuraim">Ash-Shuraim</option><option value="tablawi">At-Tablawi</option><option value="basfar">Basfar</option><option value="basfar2">Basfar II</option><option value="bukhatir">Bukhatir</option><option value="ayyub">Muhammad Ayyub</option><option value="jibreel">Muhammad Jibreel</option><option value="parhizgar">Parhizgar</option></select>
+</div>
+<div class="trans-audio-row">
+<span class="label">Play Translation
+</span>
+<div class="checkbox" style="float: right; margin: 6px 0;">
+<input type="checkbox" id="playTrans">
+<label for="playTrans" class="toggle">
+<div class="slider"></div>
+</label>
+</div>
+</div>
+<div>
+<span class="label">Speed
+</span>
+<select id="playSpeed"><option value="300">3.0x</option><option value="250">2.5x</option><option value="200">2.0x</option><option value="190">1.9x</option><option value="180">1.8x</option><option value="170">1.7x</option><option value="160">1.6x</option><option value="150">1.5x</option><option value="140">1.4x</option><option value="130">1.3x</option><option value="120">1.2x</option><option value="110.00000000000001">1.1x</option><option value="100">1.0x</option><option value="90">0.9x</option><option value="80">0.8x</option><option value="70">0.7x</option><option value="60">0.6x</option><option value="50">0.5x</option><option value="40">0.4x</option><option value="30">0.3x</option></select>
+</div>
+<div>
+<span class="label">Aya Repeat</span>
+<select id="playRepeat"><option value="1">Once</option><option value="2">Twice</option><option value="3">Three times</option><option value="4">Four times</option><option value="5">Five times</option><option value="100">Always</option></select>
+</div>
+</div>
+<div class="title">Display</div>
+<div class="content">
+<div>
+<span class="label">Font</span>
+<select id="fontName"><option value="def">Default</option><option value="hafs">KFGQPC Hafs</option><option value="naskh">KFGQPC Naskh</option><option value="me_quran">Me-Quran</option><option value="saleem">PDMS Saleem</option><option value="scheherazade">Scheherazade</option></select>
+</div>
+<div>
+<span class="label">Size</span>
+<select id="fontSize"><option value="200">200%</option><option value="175">175%</option><option value="150">150%</option><option value="140">140%</option><option value="130">130%</option><option value="120">120%</option><option value="110">110%</option><option value="105">105%</option><option value="100">100%</option><option value="95">95%</option><option value="90">90%</option><option value="80">80%</option><option value="70">70%</option></select>
+</div>
+<div>
+<span class="label">Mode</span>
+<select class="displayMode">
+<option value="mobile">Mobile</option>
+<option value="desktop">Desktop</option>
+</select>
+</div>
+</div>
+<div class="caption">
+You can switch between mobile and desktop versions using the mode option above.
+</div>
+<div class="caption" style="margin-top: 15px;">
+<a href="https://tanzil.net/docs/">About</a>
+&nbsp;·&nbsp;
+<a id="contact" href="mailto:support@tanzil.net">Contact Us</a>
+&nbsp;·&nbsp;
+<a href="https://facebook.com/tanzil.net">Follow</a>
+</div>
+</div>
+</div>
+</div>
+<ul class="page-icons nav">
+<li class="selected"><a href="https://tanzil.net/#quran" class="icon-book"></a></li>
+<li class=""><a href="https://tanzil.net/#trans" class="icon-text"></a></li>
+<li>
+<div class="circle-player">
+<svg id="circle" viewport="0 0 30 30">
+<circle id="disk" r="29.5" cx="30" cy="30"></circle>
+<circle id="pad" r="24" cx="30" cy="30"></circle>
+<circle id="bar" r="24" cx="30" cy="30" style="stroke-dasharray: 150.796, 150.796; stroke-dashoffset: 150.796px; display: inline;"></circle>
+</svg>
+<svg class="play-icon play" viewBox="0 0 16 16">
+<path d="m11.596 8.697-6.363 3.692c-.54.313-1.233-.066-1.233-.697V4.308c0-.63.692-1.01 1.233-.696l6.363 3.692a.802.802 0 0 1 0 1.393z">
+</path>
+</svg>
+<svg class="play-icon pause ui-hidden" viewBox="0 0 16 16" style="display: none;">
+<path d="M5.5 3.5A1.5 1.5 0 0 1 7 5v6a1.5 1.5 0 0 1-3 0V5a1.5 1.5 0 0 1 1.5-1.5zm5 0A1.5 1.5 0 0 1 12 5v6a1.5 1.5 0 0 1-3 0V5a1.5 1.5 0 0 1 1.5-1.5z">
+</path>
+</svg>
+</div>
+</li>
+<li class=""><a href="https://tanzil.net/#search" class="icon-search"></a></li>
+<li class=""><a href="https://tanzil.net/#settings" class="icon-list"></a></li>
+</ul>
+</div></div>
+<div id="jplayer-box"></div>
+<div class="font-tester events" style="font-family: hafs, &quot;Times New Roman&quot;; display: none;">2</div>
+
+
+
+
+
+</body></html>
+------MultipartBoundary--MmrF2kPcdZeStOV73XeknquzSXF3QNZUZczNGvtqRw----
+Content-Type: image/png
+Content-Transfer-Encoding: binary
+Content-Location: https://tanzil.net/img/sura-frame.png
+
+�PNG
+
+   IHDR  R   1   �ѝ   gAMA  ��7��   tEXtSoftware Adobe ImageReadyq�e<   `PLTE����ȳ-s?���X�e�μ���ל<�EENY\c)p�y�i��.�����m�����ʖ��������A��Y��꭭;��Я���������   ��    tRNS������������������������������� \\�  �IDATx�웉r۸EI !l\���_΅d'��ı��=�];��x���&D�/�d�/��ó�l�F�I�h>_�rt��s�p�OAz��a��7���T�����)H��������Q���J����|��L����m������A�<�ך�%{q�t���ڶ�o"��P7�~/oɔ�fj����\����;���H/�u�M�/JAq�h�V����N�U���o!��i�R0��ݫ��W	��<U�/�����e[�.�0 ��(Jt�L6�x �$b��W9�^��H�n}�D���_����N���ܒm�1��u?k�R��*�}����	Dԩ[���dr4�@J¨�[.CLfz��=��O_y�><��v���1F�W�@��ZkFit`
+�B2�?�Bz�Z�`���ӣ��e����H3���e3N�uE9�y�7����D����G]A�(�9iS��$W�{�N�4 
+��n%g��s��R]�,��\�d
+����w�~�	�3�5��3�}?�H�k[���d�f���uݺi����b���@�ѻץE�hԚ�	�#�qt� ��z�v �߈T��(���N,�z�����H/��I��ۻ�F!��a��2��.��MÃ��鿀�刀o��p.���Vs���M��.�V4D�2��I�W&�V�P��]!��H)G��w�}�Nu�36F���M�XOK�C��/ӊB�s�᛾�}�㹏>�B�a�`GJE�h5'��#X/�>]�3Ӷd��6�o@%&��q;<��~�!�R,7��T����R/3���Z��1��/c��&"�������,�0Fn5�d�Sm|��N��il�<H�d,%���Z�	��q&�t��1��]����c�Rh-�d�0DQ�q�Z٪FQ�G���D۱Α<jآc��h��B��d1�UЂ�r�o+ӳC4Q@�:Ð���q�tF�D	Q�]�g����Ơ@MFD�=x!��B����2�@�D�L~E�X�T]�ra����C��2���P��e��B�5�9T����:��бjx��C��\c��������j�����Z���~\/�j���f\{(�W�������iII?4TY����.K'}WQ(��#��.��[����yrB
+�h�<�
+�������n�J��/ߦs�c8����􏤤,D�ZE���G��Nt�s9@�SL���gt�:h78�AU�Di����M���C�&���C(H�`�/�R��7�A
+�{Q����>��	�&���Zr��|�V��Z7Bq�Q�_��&5a��ΑnȔ��>6I������N�I��ޚ�����*�g�-1w��{ϩ[kx?\��#�k��C��_p{��<��m	��T��2�����o;�n�]&%yc9ĔX�"��5�[2����>���.C3�����t�&O��*�R��t�sr�y��=R��FN���J��aY�~�h��[Ʒ��h���h�:�s|D�2���|���w���Vʢ�O��%�`B�gI��b�6Ԕ2ߨ�Q�Lt�*��vG��l��n~[�ee�m��?���J�L+�� �ernZ.�{��ͻ>I^p���v�̋��� ݖi
+UE4���i.vl�;8��>�HD��ɮ��_�*�~-���Hz��R�N'�ݚּ�š��DJg��*�][Z��CD?��;�\ְ����G�}}����z�a���Z��ߌ/_H���/ �M7���    IEND�B`�
+------MultipartBoundary--MmrF2kPcdZeStOV73XeknquzSXF3QNZUZczNGvtqRw----
+Content-Type: text/css
+Content-Transfer-Encoding: binary
+Content-Location: https://tanzil.net/dist/main.css?v24449
+
+@charset "utf-8";
+
+* { margin: 0px; padding: 0px; outline: 0px; }
+
+html { box-sizing: border-box; }
+
+*, ::before, ::after { box-sizing: inherit; }
+
+body { background-color: rgb(246, 246, 246); font-family: Arial, Helvetica, sans-serif; font-size: 12px; }
+
+p, ul, ol { margin: 0.5em 0px 1em; }
+
+ul, ol { padding-left: 3em; }
+
+img { border-width: medium; border-style: none; border-color: currentcolor; border-image: none; }
+
+a { color: blue; text-decoration: none; }
+
+a:hover { color: blue; }
+
+select, button, input { font-family: Tahoma; font-size: 11px; vertical-align: middle; background-color: white; }
+
+label { display: inline-block; vertical-align: middle; }
+
+input[type="checkbox"], input[type="radio"] { margin: 0px 6px 0px 1px; height: 13px; }
+
+.floatStart { float: left; }
+
+.floatEnd { float: right; }
+
+.icon { background-image: url("../img/icons.png"); }
+
+.icon-btn { width: 16px; height: 16px; border: 0px; cursor: pointer; vertical-align: middle; }
+
+.button { border: 1px solid rgb(136, 136, 153); background-image: linear-gradient(rgb(255, 255, 255) 14%, rgb(251, 251, 251) 60%, rgb(225, 226, 227)); cursor: pointer; padding: 0.2em; margin: 0px 0.2em; text-align: center; vertical-align: middle; display: inline-block; border-radius: 2px; }
+
+.button:hover { border-color: rgb(125, 152, 184); background-image: linear-gradient(rgb(227, 240, 255) 60%, rgb(209, 230, 255)); box-shadow: rgba(0, 0, 0, 0.1) 0px 1px 1px; }
+
+.web { width: 768px; margin: 0px auto; padding: 0px; display: block; box-shadow: rgba(0, 0, 0, 0.2) 0px 0px 6px 0px, rgba(0, 0, 0, 0.19) 0px 0px 8px 0px; }
+
+#body-content { width: 768px; display: table-row; }
+
+#side-content { width: 202px; height: 100%; overflow: hidden; color: rgb(51, 51, 51); padding: 0px 6px 40px; background: rgb(251, 251, 251); border-style: solid; border-color: rgb(204, 204, 204); border-image: none; border-width: 0px 1px 0px 0px; display: table-cell; }
+
+#main-content { width: 566px; padding-bottom: 40px; background: white; position: relative; display: table-cell; }
+
+#footer-content { background: rgb(248, 247, 244); border-top: 1px solid silver; border-bottom: 1px solid silver; padding: 4px; font: 10px Verdana; text-align: center; }
+
+#top-content { background: url("../img/header.png") no-repeat rgb(19, 65, 101); height: 72px; border-bottom: 1px solid rgb(29, 57, 76); }
+
+#top-content a:hover { background: none; }
+
+.top-menu { background-color: rgb(16, 49, 69); background-image: linear-gradient(rgb(59, 78, 104) 14%, rgb(46, 69, 99) 60%, rgb(16, 49, 69)); height: 19px; }
+
+.top-menu ul { list-style-type: none; margin: 0px; padding: 0px; }
+
+.top-menu li { float: left; display: block; }
+
+.top-menu a { float: left; display: block; padding: 0px 9px; height: 19px; line-height: 16px; color: rgb(195, 200, 203); font-family: Verdana; font-size: 12px; }
+
+.top-menu a:hover { background-image: linear-gradient(rgb(102, 138, 186) 14%, rgb(96, 132, 181) 60%, rgb(61, 100, 154)); color: rgb(255, 255, 254); }
+
+.top-menu.embed, .top-menu.embed a { height: 27px; line-height: 26px; }
+
+.embed .embed-title a:hover { background-position: 0px -1px; }
+
+.sub-menu { font-family: Tahoma, Arial; font-size: 11px; color: rgb(85, 85, 85); background: rgb(252, 252, 252); margin: 16px 3px 0px; width: 184px; overflow: visible; text-align: left; text-shadow: rgb(255, 255, 255) 0px 1px 0px; box-shadow: rgb(238, 238, 238) 0px 1px 1px; }
+
+.menu-top { background-color: rgb(235, 238, 243); background-image: linear-gradient(rgb(252, 252, 252) 14%, rgb(235, 238, 243) 65%, rgb(223, 227, 236)); padding: 4px 7px; font-family: Verdana; font-size: 10px; font-weight: bold; color: rgb(70, 130, 180); border: 1px solid rgb(208, 208, 191); border-radius: 5px 5px 0px 0px; cursor: pointer; }
+
+.menu-top:hover { color: blue; }
+
+.menu-content, .menu-body { display: none; }
+
+.small-button { width: 20px; height: 17px; padding: 0px; margin: 0px 0px 0px 2px; }
+
+.menu-setting-icon { position: absolute; top: -18px; right: -1px; width: 20px; }
+
+.menu-body { border-width: 0px 1px 1px; border-style: none solid solid; border-color: currentcolor rgb(208, 208, 191) rgb(208, 208, 191); border-image: none; padding: 8px 0px; border-radius: 0px 0px 4px 4px; }
+
+.menu-body .menu-row { padding: 2px 0px 2px 7px; margin: 0px; position: relative; }
+
+.menu-body a { font-family: "Lucida Grande", "Lucida Sans Unicode", Helvetica, Arial; }
+
+.menu-body label { font-size: 11px; }
+
+.menu-body label.small { width: 43px; font-size: 12px; }
+
+.menu-body select.small { width: 70px; }
+
+.menu-body select { height: 19px; width: 122px; border: 1px solid rgb(189, 199, 216); padding: 1px; }
+
+.menu-body select.long { width: 168px; }
+
+.menu-body option { padding: 1px 3px; }
+
+.menu-body input[type="text"] { padding: 2px 3px; border: 1px solid rgb(189, 199, 216); background-color: white; }
+
+.menu-body input.small { width: 70px; }
+
+.menu-top span { display: inline-block; vertical-align: text-top; margin-top: 2px; width: 15px; height: 10px; background-position: -2px -35px; }
+
+.collapsed .menu-top span { background-position: -18px -35px; }
+
+.menu-body .vspace { display: block; height: 5px; }
+
+.web .searchText, .web #gotoText { width: 140px; padding: 3px; direction: rtl; height: 21px; }
+
+#gotoText { direction: ltr; }
+
+.search-menu { padding-top: 10px; }
+
+.search-menu .button { width: 24px; height: 20px; position: absolute; top: 3px; right: 5px; padding: 0px 2px; border: 1px solid rgb(48, 121, 237); border-radius: 2px; background-color: rgb(77, 144, 254); background-image: none; }
+
+.search-menu .button:hover { border: 1px solid rgb(47, 91, 183); box-shadow: rgba(0, 0, 0, 0.1) 0px 1px 1px; background-color: rgb(53, 122, 232); background-image: none; }
+
+.menu-body .comment-row { margin: 0px 8px -4px; font-size: 10px; text-align: right; }
+
+.menu-body .icon { width: 16px; height: 16px; display: inline-block; cursor: pointer; }
+
+.info-mark { font-size: 11px; color: blue; cursor: pointer; position: relative; top: -4px; left: 1px; }
+
+#rootMenu { width: 140px; height: 21px; margin: 0px; direction: rtl; }
+
+#charList { color: gray; direction: rtl; text-align: center; border-top: 1px solid rgb(238, 238, 238); border-bottom: 1px solid rgb(238, 238, 238); margin: 5px 7px; background: rgb(246, 246, 250); padding: 2px 3px; cursor: pointer; }
+
+#charList a { color: rgb(119, 119, 187); line-height: 1.5em; font-family: Tahoma; }
+
+#charList a:hover { background: rgb(221, 221, 255); color: blue; }
+
+.current-char { background: rgb(221, 221, 255); color: green; }
+
+.reciter .icon-close { margin: 0px 2px; }
+
+.icon-setting { background-position: -64px -16px; }
+
+.icon-setting:hover { background-position: -64px 0px; }
+
+.icon-close { background-position: -96px -16px; }
+
+.icon-close:hover { background-position: -96px 0px; }
+
+.icon-search-box { background-position: -96px -48px; }
+
+.sound-options { display: none; background: rgb(244, 244, 245); padding: 8px 0px 5px; border-bottom: 1px solid rgb(221, 221, 221); }
+
+.sound-options select { width: 122px; }
+
+div.menu-row.trans-audio-row { margin-top: 6px; }
+
+.web .search-tab { width: 500px; margin: 25px 32px 40px; }
+
+.searchHeader { font-family: Arial; font-weight: normal; font-size: 14px; padding: 5px 3px; color: rgb(51, 51, 51); }
+
+.searchOffset { font-family: Arial; font-size: 12px; line-height: 1.1em; width: 20px; height: 1.5em; padding: 1px; text-align: center; border: 2px solid rgb(170, 170, 170); }
+
+.searchFrame { font-size: 19px; border: 4px solid rgb(212, 221, 204); background: rgb(245, 255, 235); direction: ltr; }
+
+.searchResults { font-family: hafs, "Traditional Arabic", Arial; direction: rtl; line-height: 2em; padding: 0px; }
+
+.result { cursor: pointer; border-bottom: 1px solid rgb(212, 221, 204); padding: 5px 10px; }
+
+.result:hover { background: rgb(228, 238, 220); }
+
+.searchResults .spec, .searchResults .number { white-space: nowrap; color: green; font-size: 1.07em; }
+
+.searchResults .spec { font-size: 0.85em; margin-right: 3px; }
+
+.searchResults .number { font-size: 0.8em; font-family: arial; }
+
+.searchResults .highlight { color: rgb(52, 120, 246); }
+
+#searchPattern { font-family: Tahoma, "Traditional Arabic", Arial; background: rgb(243, 243, 255); }
+
+.dbox-wrapper { display: none; z-index: 10000; position: absolute; top: 125px; left: 500px; width: 400px; padding: 10px; background-color: rgba(0, 0, 0, 0.5); border-radius: 8px; font-family: "Lucida Grande", Tahoma, Verdana, Arial, sans-serif; }
+
+.dbox-loading { background-color: rgb(242, 242, 242); color: rgb(51, 51, 51); border: 1px solid rgb(96, 96, 96); font-size: 24px; padding: 10px; }
+
+.dbox-title { background-color: rgb(50, 144, 149); color: white; border-width: 1px 1px 0px; border-style: solid; border-color: rgb(57, 101, 101); border-image: none; font-size: 14px; font-weight: bold; margin: 0px; }
+
+.dbox-title span { display: inline-block; padding: 5px 10px; }
+
+a.dbox-close { color: rgb(255, 255, 254); float: right; padding: 5px 7px; font-weight: bold; text-decoration: none; font-family: arial, helvetica, tahoma, verdana, sans-serif; }
+
+a.dbox-close:hover { text-decoration: underline; }
+
+.dbox-body { background: rgb(255, 255, 255); border-width: 1px; border-style: solid; border-color: rgb(50, 144, 149) rgb(85, 85, 85) rgb(85, 85, 85); border-image: none; }
+
+.dbox-content { padding: 0px; border-bottom: 1px solid rgb(204, 204, 204); overflow: auto; }
+
+.dbox-footer { background: rgb(242, 242, 242); padding: 8px 10px; text-align: right; font-weight: bold; color: rgb(51, 51, 51); }
+
+.dbox-footer .button { font-family: Arial, sans-serif; font-size: 13px; padding: 5px 9px; margin-left: 6px; }
+
+.dbox-footer .button:hover { color: black; }
+
+.dbox-content h2 { font-size: 13px; margin: 0.5em 0px; }
+
+.dbox-content h3 { font-size: 12px; margin: 0.5em 0px; }
+
+.dbox-content li { margin-bottom: 0.2em; }
+
+.dbox-content a { color: rgb(59, 89, 152); text-decoration: none; }
+
+.dbox-content a:hover { text-decoration: underline; }
+
+#about, #resources { padding: 10px; }
+
+.tip { z-index: 1000; }
+
+.tip-wrapper { border: 1px solid rgb(153, 153, 153); font-family: Tahoma, Arial; font-size: 12px; color: rgb(69, 69, 69); }
+
+.tip-title { background-color: rgb(225, 225, 225); padding: 2px 4px; font-weight: bold; }
+
+.tip-content { background-color: rgb(255, 255, 255); padding: 2px 4px; }
+
+a.tip-close, a.tbox-close { color: rgb(153, 153, 153); float: right; font-size: 12px; text-decoration: none; font-family: arial, helvetica, tahoma, verdana, sans-serif; }
+
+a.tip-close:hover, a.tbox-close:hover { text-decoration: underline; }
+
+.tip-shadow { background-color: rgba(200, 200, 200, 0.6); }
+
+.tip-shadow2 { box-shadow: rgb(170, 170, 170) 3px 3px 4px; }
+
+.transTip .tip-wrapper { border: 2px solid rgb(136, 204, 187); font-size: 13px; }
+
+.transTip .tip-title { background-color: rgb(226, 242, 232); color: rgb(51, 51, 51); padding: 7px 10px; font-weight: bold; font-family: Tahoma, Arial; font-size: 12px; }
+
+.transTip .tip-content { background-color: rgb(255, 255, 255); color: rgb(64, 64, 64); padding: 7px 10px 10px; }
+
+.tbox { z-index: 100; display: none; position: absolute; padding-right: 10px; }
+
+.tbox-wrapper { width: 250px; background-color: rgb(255, 255, 255); font-family: Tahoma, Arial; font-size: 13px; }
+
+.tbox-wrapper { position: relative; border: 3px solid rgb(183, 216, 177); border-radius: 3px; }
+
+.tbox-title { background-color: rgb(228, 238, 220); padding: 8px 7px; font-weight: bold; color: rgb(51, 51, 51); font-size: 12px; }
+
+.tbox-content { background-color: rgb(255, 255, 255); padding: 7px 7px 9px; color: rgb(64, 64, 64); }
+
+.tbox-title, .tip-title { direction: ltr; text-align: left; }
+
+.tbox-title.rtl, .tip-title.rtl { text-align: right; }
+
+.rtl a.tbox-close, .rtl a.tip-close { float: left; }
+
+.console { z-index: 1000; position: absolute; top: 0px; left: 0px; width: 250px; background: white; }
+
+.modal .tbox, .modal .tip, .modal .qtip { visibility: hidden; }
+
+.tipsy { padding: 5px; position: absolute; z-index: 100000; font-family: "Helvetica Neue", Helvetica, Tahoma, Arial; font-size: 12px; }
+
+.tipsy-inner { padding: 3px 8px; background-color: black; color: rgb(238, 238, 238); max-width: 200px; text-align: center; }
+
+.tipsy-inner { border-radius: 3px; }
+
+.tipsy-arrow { position: absolute; background: url("../img/tipsy.gif") left top no-repeat; width: 9px; height: 5px; }
+
+.tipsy-n .tipsy-arrow { top: 0px; left: 50%; margin-left: -4px; }
+
+.tipsy-nw .tipsy-arrow { top: 0px; left: 10px; }
+
+.tipsy-ne .tipsy-arrow { top: 0px; right: 10px; }
+
+.tipsy-s .tipsy-arrow { bottom: 0px; left: 50%; margin-left: -4px; background-position: left bottom; }
+
+.tipsy-sw .tipsy-arrow { bottom: 0px; left: 10px; background-position: left bottom; }
+
+.tipsy-se .tipsy-arrow { bottom: 0px; right: 10px; background-position: left bottom; }
+
+.tipsy-e .tipsy-arrow { top: 50%; margin-top: -4px; right: 0px; width: 5px; height: 9px; background-position: right top; }
+
+.tipsy-w .tipsy-arrow { top: 50%; margin-top: -4px; left: 0px; width: 5px; height: 9px; }
+
+.font-tester { position: absolute; left: -10000px; font-size: 19px; display: none; }
+
+#jplayer-box { height: 0px; width: 0px; }
+
+.ui-tab { margin: 0px; padding: 0.2em 0.2em 0px; }
+
+.ui-tab li { list-style: none; float: left; position: relative; top: 1px; margin: 0px 0.2em 1px 0px; padding: 0px; white-space: nowrap; border-bottom: 0px !important; }
+
+.ui-tab a { float: left; padding: 0.5em 1em; text-decoration: none; cursor: pointer; }
+
+.ui-tab .selected { margin-bottom: 0px; padding-bottom: 1px; }
+
+.ui-tab .selected a { cursor: text; }
+
+.ui-tab a:active { outline: none; }
+
+#menu-tab ul { background: rgb(235, 238, 243); border-width: 0px 1px 1px; border-style: none solid solid; border-color: currentcolor rgb(204, 204, 204) rgb(204, 204, 204); border-image: none; padding: 4px 2px 0px; }
+
+#menu-tab li { background: rgb(252, 252, 252); border: 1px solid rgb(204, 204, 204); margin: 0px 0px 0px 2px; }
+
+#menu-tab a { background: rgb(236, 239, 240); padding: 1px 4px 2px; font-family: Verdana; font-size: 9px; color: rgb(153, 153, 153); }
+
+#menu-tab a:hover { background: rgb(251, 251, 251); color: blue; }
+
+#menu-tab .selected a, #menu-tab .selected a:hover { background: rgb(252, 252, 252); color: rgb(70, 130, 180); }
+
+#page-tab { position: relative; }
+
+#page-tab ul { background: rgb(228, 238, 220); border-bottom: 1px solid rgb(204, 204, 204); padding: 7px 12px 0px; }
+
+#page-tab li { background: white; border: 1px solid rgb(204, 204, 204); margin: 0px 4px 0px 2px; }
+
+#page-tab a { background: rgb(236, 239, 240); padding: 2px 6px; font-family: Verdana; font-size: 11px; color: rgb(119, 119, 119); }
+
+#page-tab a:hover { background: rgb(251, 251, 251); color: rgb(70, 130, 180); }
+
+#page-tab .selected a, #page-tab .selected a:hover { background: white; color: blue; }
+
+.ui-helper-clearfix::after { content: "."; display: block; height: 0px; clear: both; visibility: hidden; }
+
+.ui-helper-clearfix { display: inline-block; }
+
+* html .ui-helper-clearfix { height: 1%; }
+
+.ui-helper-clearfix { display: block; }
+
+.ui-hidden { display: none; }
+
+.no-hover:hover { background-color: white; }
+
+.top-ad { display: none; position: relative; font-family: "lucida grande", tahoma, arial; font-size: 12px; background-color: rgb(255, 249, 215); border: 1px solid rgb(226, 200, 34); padding: 8px; color: rgb(34, 34, 34); margin: 16px 32px -4px; }
+
+.about-icon { width: 64px; height: 64px; margin: 8px; }
+
+#loadingImage { position: absolute; right: 10px; top: 6px; }
+
+.loader { border-width: 3px 2px 2px; border-style: solid; border-color: rgb(50, 144, 149) rgb(243, 243, 243) rgb(243, 243, 243); border-image: none; border-radius: 50%; width: 16px; height: 16px; animation: 1s linear 0s infinite normal none running spin; }
+
+@keyframes spin { 
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+#quran-tab { font-size: 19px; }
+
+.quran { width: 500px; margin: 4px 32px; padding-top: 20px; direction: ltr; }
+
+.qFrame { background: url("../img/frame.png") repeat-y rgb(247, 252, 227); }
+
+.qFrameTop { height: 23px; }
+
+.qFrameMiddle { background-position: -500px 0px; line-height: 2.35em; font-family: "Traditional Arabic", Scheherazade, "Times New Roman"; }
+
+.qFrameBottom { background-position: 0px bottom; height: 23px; }
+
+.suraHeaderFrame { background: url("../img/sura-frame.png") center center no-repeat; margin: 5px 0px; text-align: center; font-family: hafs, "Times New Roman"; font-size: 20px; line-height: 45px; height: 49px; }
+
+.suraHeaderFrame.ltr { font-weight: bold; font-size: 16px; line-height: 47px; }
+
+.quranPageHeader, .quranPageFooter { direction: ltr; text-align: center; font-family: "Times New Roman"; font-weight: bold; font-size: 16px; padding: 5px; color: rgb(51, 51, 51); }
+
+.quranText { direction: rtl; font-size: 1.15em; text-align: justify; margin: 0px 30px; padding: 16px 14px; color: black; }
+
+.aya { transition: background 0.6s; -webkit-tap-highlight-color: transparent; }
+
+.aya:hover { background-color: rgb(228, 238, 220); }
+
+.aya.selected, .aya.highlight { background-color: rgb(196, 236, 189); }
+
+.quranText .ayaNumber { font-family: hafs; }
+
+.ayaNumber { font-size: 0.9em; white-space: nowrap; color: rgb(0, 85, 0); cursor: pointer; }
+
+.ayaNumber a { color: rgb(0, 85, 0); }
+
+.juz-sign { color: rgba(0, 85, 0, 0.75); }
+
+.aya.highlight .sign { color: black; }
+
+.aya.highlight span.highlight { color: blue; }
+
+.bism { text-align: center; }
+
+.transText .bism { font-family: hafs, "Times New Roman"; font-size: 1.3em; margin: 0.5em 0px; }
+
+.sign { color: rgb(251, 118, 0); }
+
+.internal-sign { color: green; }
+
+.quranText { font-family: hafs; font-size: 1.15em; }
+
+.arrow-link { font-family: "Times New Roman"; color: rgb(170, 170, 170); font-size: 0.9em; text-decoration: none; }
+
+.arrow-link:hover { color: rgb(102, 102, 102); text-decoration: none; }
+
+.transText { font-family: Tahoma, Arial, "Times New Roman", sans-serif; line-height: 1.5em; width: 412px; margin: 0px 44px; padding: 16px 0px; }
+
+div.transText .ayaNumber { font-family: Tahoma, Arial, "Times New Roman", sans-serif; font-size: 0.95em; }
+
+div.player-interface { vertical-align: middle; margin: 3px 0px 0px; position: relative; width: 168px; height: 19px; border: 0.5px solid rgb(221, 221, 221); background-image: linear-gradient(rgb(255, 255, 255) 14%, rgb(238, 238, 238) 65%, rgb(204, 204, 204)); box-shadow: rgb(136, 136, 136) 0px 2px 0px; direction: ltr; display: inline-block; }
+
+.player-interface div { overflow: hidden; padding: 0px; margin: 0px; }
+
+div.play-icon { position: absolute; height: 16px; left: 0px; padding: 1px 4px 1px 1px; cursor: pointer; border-right: 1px solid rgb(204, 204, 204); }
+
+.player-interface .icon { width: 14px; height: 16px; }
+
+.icon-play { background-position: 0px 0px; }
+
+.icon-play:hover { background-position: 0px -16px; }
+
+.icon-pause { background-position: -16px 0px; }
+
+.icon-pause:hover { background-position: -16px -16px; }
+
+div.player-progress { position: absolute; top: 6px; left: 25px; width: 98px; height: 6px; }
+
+div.player-seek-bar { background-color: rgb(171, 172, 211); width: 0px; height: 6px; cursor: pointer; }
+
+div.player-play-bar { background-color: rgb(0, 0, 153); width: 0px; height: 6px; }
+
+div.player-speed-pad { position: absolute; height: 16px; left: 130px; cursor: pointer; border-left: 1px solid rgb(204, 204, 204); text-align: right; }
+
+div.player-speed-pad select#playSpeed { appearance: none; background: none; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; padding-right: 7px; margin-top: 1px; color: rgb(68, 68, 68); width: 35px; direction: rtl; height: 16px; line-height: 14px; font-family: Arial, Helvetica, sans-serif; font-size: 11px; cursor: inherit; }
+
+.circle-player { position: relative; margin: -18px auto 0px; width: 60px; height: 60px; cursor: pointer; }
+
+.circle-player svg { position: absolute; left: 0px; }
+
+.circle-player .play-icon { width: 36px; height: 36px; top: 12px; left: 12px; fill: rgb(20, 140, 132); }
+
+.circle-player .play-icon.play { left: 13px; }
+
+#circle { width: 60px; height: 60px; }
+
+#circle circle { stroke-width: 3.5px; transform: rotate(-90deg); transform-origin: 50% 50%; fill: transparent; }
+
+#circle #disk { fill: white; }
+
+#circle #pad { stroke: rgb(20, 140, 132); }
+
+#circle #bar { stroke: rgb(192, 224, 222); display: none; }
+
+html { text-size-adjust: 100%; }
+
+.mobile { font-family: "SF Pro Text", arial, sans-serif; }
+
+.noSelect, .page-icons *, .page-header *, .arrow * { user-select: none; -webkit-tap-highlight-color: transparent; outline: none !important; }
+
+.mobile .aya { padding: 0.17em 0px; }
+
+.mobile .transText .aya { padding: 0.16em 0px; }
+
+.mobile .aya:hover { background-color: transparent; }
+
+.mobile .aya.selected { background-color: rgb(213, 241, 208); color: black; }
+
+.swipe { position: fixed; top: 44px; left: 0px; overflow: hidden; visibility: hidden; }
+
+.swipe-wrap { position: relative; }
+
+.swipe-wrap > div { float: left; width: 100%; position: relative; }
+
+.swipe .page { width: 375px; overflow: scroll; background-color: rgb(238, 238, 238); border-right: 0.5px solid rgb(213, 213, 218); font-size: 19px; line-height: 2.32em; }
+
+.swipe .page::-webkit-scrollbar { display: none; }
+
+.swipe .page { scrollbar-width: none; }
+
+.swipe .quranText { width: 100%; margin: 0px 25px 0px 0px; padding: 22px 5% 30px; background-color: white; border-right: 0.5px solid rgb(213, 213, 218); }
+
+.page-header { position: fixed; top: 0px; left: 0px; width: 100%; height: 44px; background-color: rgb(230, 230, 235); padding: 0px 5%; font-family: hafs, "Times New Roman"; color: black; font-weight: normal; border-bottom: 0.5px solid rgb(178, 178, 178); font-size: 17px; line-height: 44px; }
+
+.page-header.rtl { direction: rtl; font-size: 18px; line-height: 42px; }
+
+.page-header > div { width: 40%; height: 36px; overflow: hidden; white-space: nowrap; float: right; cursor: pointer; }
+
+.page-header.ltr > div { float: left; }
+
+.page-header .pageNumber { width: 20%; text-align: center; }
+
+.page-header.rtl > .suraName { text-align: right; }
+
+.page-header.rtl > .juzName { text-align: left; }
+
+.page-header.ltr > .juzName { text-align: right; }
+
+.dropdown::after { padding-left: 7px; content: "J"; font-family: icon; font-size: 8px; font-weight: bold; color: rgb(51, 51, 51); }
+
+.rtl .dropdown::after { padding: 0px 7px 0px 0px; }
+
+.arrow span { display: none; position: fixed; top: 3px; font-size: 16px; padding: 10px 3%; cursor: pointer; }
+
+.arrow .left { right: 55%; }
+
+.arrow .right { left: 55%; }
+
+@media (min-width: 500px) {
+  .arrow span { display: block; }
+}
+
+.page-icons { position: fixed; bottom: 0px; width: 100%; height: 50px; background: rgb(230, 230, 235); border-top: 0.5px solid rgb(178, 178, 178); list-style: none; padding: 0px; margin: 0px; }
+
+.page-icons > li { width: 20%; text-align: center; float: left; display: block; }
+
+.page-icons > li.selected { background-color: rgb(20, 140, 132); color: white; }
+
+.page-icons > li > a { font-size: 22px; color: rgb(102, 102, 102); width: 100%; height: 50px; padding: 14px 0px 7px; cursor: pointer; display: inline-block; }
+
+.page-icons > li.selected > a { color: white; }
+
+.browse { display: none; top: 44px; }
+
+.browse.rtl { direction: rtl; }
+
+.browse.rtl .content { padding: 0px 0px 0px 5%; font-family: hafs; font-size: 18px; }
+
+.browse .header { font-size: 17px; }
+
+.browse.rtl .header { font-family: hafs; font-size: 18px; }
+
+.browse .header > span { padding: 0px 5%; height: 44px; display: inline-block; opacity: 0.5; cursor: pointer; }
+
+.browse .header > span.selected { opacity: 1; }
+
+.settings.browse .header { padding: 0px; top: 44px; }
+
+.settings.browse .body { top: 88px; }
+
+.settings { position: fixed; left: 0px; width: 100%; font-family: "SF Pro Text", arial, sans-serif; font-size: 17px; color: rgb(109, 109, 113); background-color: rgb(242, 242, 246); display: none; }
+
+.settings .header { position: fixed; top: 0px; width: 100%; height: 44px; background-color: rgb(20, 140, 132); color: white; padding: 0px 5%; font-size: 18px; line-height: 44px; }
+
+.settings .header .title { width: 100%; text-align: center; }
+
+.settings .header .back { position: absolute; top: 0px; left: 8%; line-height: 44px; cursor: pointer; }
+
+.settings.rtl .header .back { position: absolute; top: 0px; left: 0px; right: 8%; direction: rtl; }
+
+.settings .header .back::before { position: fixed; top: 0px; right: 92%; color: white; line-height: 44px; content: "H "; font-family: icon; text-align: left; font-size: 15px; font-weight: bold; }
+
+.settings.rtl .header .back::before { right: 0px; left: 92%; content: "I "; }
+
+.settings .body { position: fixed; top: 44px; width: 100%; overflow: scroll; background-color: rgb(242, 242, 246); padding-bottom: 50px; }
+
+.settings .body .title { padding: 30px 5% 5px; text-transform: uppercase; font-size: 13px; color: rgb(102, 102, 102); }
+
+.settings .content { border-top: 0.5px solid rgb(204, 204, 204); border-bottom: 0.5px solid rgb(204, 204, 204); background-color: white; color: black; padding-left: 5%; }
+
+.settings.rtl .content { padding: 0px 5% 0px 0px; direction: rtl; }
+
+.settings .content > div { position: relative; clear: both; height: 44px; border-bottom: 0.5px solid rgb(204, 204, 204); padding-right: 5%; line-height: 42px; cursor: pointer; }
+
+.settings.rtl .content > div { padding: 0px 0px 0px 5%; }
+
+.settings .content > div.selected::before { float: right; width: 20px; line-height: 44px; content: "L"; font-family: icon; text-align: right; font-size: 17px; color: rgb(52, 120, 246); padding-right: 5%; font-weight: bold; }
+
+.settings.rtl .content > div.selected::before { float: left; text-align: left; padding: 0px 0px 0px 5%; }
+
+.settings .content > div:last-child { border-bottom-width: medium; border-bottom-style: none; border-bottom-color: currentcolor; }
+
+.settings .content label.select { position: absolute; right: 5%; height: 44px; width: 90%; background: none; float: right; }
+
+.settings .content select { height: 44px; max-width: 90%; min-width: 120px; font-size: 17px; letter-spacing: -0.24px; color: rgb(138, 138, 141); font-family: "SF Pro Text", arial, sans-serif; border-width: medium; border-style: none; border-color: currentcolor; border-image: none; outline: none; appearance: none; background: none; direction: rtl; text-align: right; float: right; }
+
+.settings-tab .content label.select::before { float: right; width: 20px; line-height: 44px; content: "J"; font-family: icon; text-align: right; font-size: 10px; font-weight: bold; color: rgb(170, 170, 170); }
+
+.settings .content .label { position: absolute; left: 0px; top: 2px; line-height: 40px; letter-spacing: -0.24px; padding: 0px 5px 0px 0px; display: block; background-color: white; z-index: 1; }
+
+.settings .caption { padding: 8px 5%; font-size: 13px; color: rgb(109, 109, 113); line-height: 1.45em; }
+
+.settings .link { color: rgb(52, 120, 246); cursor: pointer; }
+
+.settings a { color: rgb(52, 120, 246); }
+
+.settings select.reciteMenu { background: none; appearance: none; }
+
+.settings .reciter select { width: auto; }
+
+.settings .reciter select.repeatMenu { display: block; }
+
+.search .search-box { position: fixed; top: 44px; width: 100%; border-bottom: 0.5px solid rgb(204, 204, 204); background-color: rgb(242, 242, 246); height: 70px; }
+
+.search .search-bar { margin: 14px 5% 0px; height: 42px; border-radius: 12px; background-color: rgb(227, 227, 232); direction: rtl; }
+
+.search .search-bar span { cursor: pointer; line-height: 42px; text-align: center; padding: 10px; }
+
+.search input[type="text"] { width: 85%; font-size: 17px; background-color: rgb(227, 227, 232); border-width: medium; border-style: none; border-color: currentcolor; border-image: none; height: 30px; margin: -8px -6px 0px 0px; }
+
+.search .result-info { padding: 8px 5%; border-bottom: 0.5px solid rgb(204, 204, 204); text-align: center; display: none; }
+
+.search .body { top: 114px; }
+
+.search .results { border-bottom: 0.5px solid rgb(204, 204, 204); background-color: white; display: none; }
+
+.search .result { color: black; font-size: 1.05em; padding: 0.225em 5%; margin-right: 5%; border-bottom: 0.5px solid rgb(204, 204, 204); }
+
+.search .result:first-child { padding-top: 0.5em; }
+
+.search .result:last-child { padding-bottom: 0.5em; border-bottom: 0px; }
+
+.search .result:hover { background-color: white; }
+
+.search .result .number { font-family: "SF Pro Text", arial; color: rgb(153, 153, 153); margin: 0px -5.5% 0px 0px; display: inline-block; min-width: 4.5%; text-align: right; font-size: 0.7em; }
+
+.search .result .spec { color: rgb(153, 153, 153); margin-right: 3px; font-size: 0.85em; }
+
+.search .result .highlight { color: rgb(52, 120, 246); }
+
+.search .footer { width: 100%; padding: 15px 0px 25px; text-align: center; }
+
+.checkbox input { display: none; }
+
+.checkbox .toggle { background-color: rgb(233, 233, 234); width: 52px; height: 32px; border-radius: 16px; display: flex; flex-direction: column; }
+
+.checkbox .slider { height: 26px; width: 26px; background-color: white; box-shadow: rgb(221, 221, 221) 2px 1px 3px; border-radius: 13px; margin: 3px; }
+
+.checkbox input:checked + .toggle { background-color: rgb(101, 196, 102); }
+
+.checkbox input:checked + .toggle > .slider { align-self: flex-end; box-shadow: rgb(96, 188, 98) -2px 1px 3px; }
+
+@font-face { font-family: icon; src: url("/fonts/icons/icon.woff") format("woff"), url("/fonts/icons/icon.ttf") format("truetype"); font-weight: normal; font-style: normal; }
+
+[class*="icon-"]::before { display: inline-block; font-family: icon; font-style: normal; font-weight: normal; line-height: 1; -webkit-font-smoothing: antialiased; }
+
+.icon-book::before { content: "A"; }
+
+.icon-text::before { content: "B"; }
+
+.icon-search::before { content: "C"; }
+
+.icon-list::before { content: "D"; }
+
+.icon-play-circle::before { content: "F"; }
+
+.icon-pause-circle::before { content: "G"; }
+
+.icon-chevron-left::before { content: "H"; }
+
+.icon-chevron-right::before { content: "I"; }
+
+.icon-chevron-down::before { content: "J"; }
+
+.icon-chevron-up::before { content: "K"; }
+
+.icon-check::before { content: "L"; }
+------MultipartBoundary--MmrF2kPcdZeStOV73XeknquzSXF3QNZUZczNGvtqRw----
+Content-Type: text/css
+Content-Transfer-Encoding: binary
+Content-Location: cid:css-a7719c85-8a43-4b1a-afd7-19c4857c1976@mhtml.blink
+
+@charset "utf-8";
+
+@font-face { font-family: hafs; src: url("/fonts/hafs/hafs.woff2") format("woff2"), url("/fonts/hafs/hafs.woff") format("woff"), url("/fonts/hafs/hafs.otf") format("opentype"); }
+------MultipartBoundary--MmrF2kPcdZeStOV73XeknquzSXF3QNZUZczNGvtqRw------
